@@ -1,4 +1,4 @@
-# Tales-of-Destiny-II
+# Tales-of-Destiny-II Soft v1.3.0
 Tales of Destiny II Play Station 1
 
 1. Fully edit all character stats in the game.
